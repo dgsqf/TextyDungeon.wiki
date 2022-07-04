@@ -1,5 +1,8 @@
 A game is represented by a json file
+
+
 A game has an inventory and values which are string float pairs
+
 a game is composed of two types of objects,
 1. Encounters
 2. Actions
